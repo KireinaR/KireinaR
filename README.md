@@ -1,4 +1,4 @@
-[Site](https://um7.vercel.app)
+[Site](https://ujaanmukherjee.vercel.app)
 [LinkedIn](https://linkedin.com/in/um007)
 <p align="center">
   <img src="assets/image-clean.png" width="100%" alt="cover">
