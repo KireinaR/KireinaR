@@ -1,24 +1,8 @@
 [Site](https://ujaanmukherjee.com)
 [LinkedIn](https://linkedin.com/in/um007)
-<$$$$$$$$$$$$$$$$$$$$@@@@@@@@@@@@$$@@@$$$$@@@@@B%%%%%BB8WW&8%BBB%88888MMW8%%BB@@$$$$@@@@@@@@@@@@@@@@@@$$$$$$$$$$$$$$$$$$$
-$$$$$$$$$@@BBBBB@@@@@@@B@@@@@@BBBBB@@@$$@@BM&W&%B8W#W8888&M*MW88&WWWMW&&&8888%%%BBB%888%BB@@@@@@@@@@@@@@@@@@$@@@@@@$$@$$
-@@@@@@@@@@@@@@@@@@@@BBBBB%%%%8888888888&&W#MW&&8&MMWWMMWM##o**#okko**MW&&&&8888&&&88%%%%%BBBB@BB@@@@@@@@@@@@@@@@@@@@@@@$
-@@@BBBBBBBBBBBB%%%8888888&&&&&&&WWMM###***##**oo***oaaaaooahkhaaoo**#**##########MMWWWWWW&&&88888%%%%%%BBBBBBBBBBBBBBBB@
-%888&&&WWWMMMMMMMMM########**oo**oakbbbdqqpddppdbbbdppdbkhaoo*##*oooooaaaaaaaahaoooo**###M#MWWW&&&&&&&&888%%%%%%%%%BBBB@
-WM###*****oooooaahhkkkkkhhhhkbdqmO0QJXcvnuucYCLQOZmmmZZZOOOZwqpdddddddpppqqwmOOOZwwwwwwwqppddbbbbkhaaao***###MWMWWWW&&&8
-88&&&WWWMM##*#***ohbdbkho*****hwQLCXnrrf\(\/frnucYLqpQXzzzXYUCLLCCJCCCCCCJJUYzzzvnxrjjrnczJL0OZZwpdkkkkhhhha&$$$$$$$$$$$
-$$$$@@@BB%%8&M##**oooooahkbdpqwwwmmZOQUcxjjuXxvU0ZwdkaobYjrXYurjffrnuvXXcuunnuxjjruvvzYJUUUJCL0OZ*@$$$$@#@$$$$$$$$$$$$$$
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$@@B@@@@B%&*adm0XnnvYUCCC0OZmwqo$$kcrtt/ttnk#hnt/ttfrvYQq*B$$@BWW&8%%B$$$$$$$$$$$$$$$$$$$$$$$
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@@@@@BBBB@@@@@@@@BB8WodmQQZb@$$$$$pXzzzYZdo##W%@@$$$@@B@$$$$$$@B@$$$$$$$$$$$$$$$$$$$$$$$$$$
-BBB@@@@@@BBBB@B%88&WWWWWWWWWMMMMM#*abpwQ0wdbpOZmwqqwZZphM$$$$$$$MW&88&&WM#okppwwdkhhaW8%%8B@$$$$$$$$$$$$$$$$$$$$$$$$$$$$
-$$$@@BBBB@@$$$$$$$$$B8WM##M##*o##MM#odbMWkhBBBoQCLO0ULOC%$$$$$$$kQZbkkdhpwwwwqmZmpbha*####8@@@@@@@@$$$$$$$$$$$$$$$$$$$$$
-@@@@@$$$$$$$$$$$$$$$$$$$@BBBB@@@@@&##MM**8@@@$$$&8%&&#kM$$$$$$$M*%$$$$$$$%&B%%*ho*#**W8B%%BBBB%8&&88%B@$$$$$$$$$$$$$@B@$
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@$$$$$$$$$$$@@$$$$$$$@#W%@$@@B@$$@8wX\1tCdaoo*#WMWWW&8888%BB%%%%%%88&MMWWWWM#M
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@@@$$$$$$$$$$$$$$&%$$$$$$B$$@#dCYUQO0wpQdhqJuttnUwba*#M#M&8%%&M***M8BB%BBB%%888888888%
-$$$$$$$$$$$$$$$$$$$$$@@@@BBB%%%&W#**MMM&8&&&odwZYUbWB@@$$$$$$$$$$BCnfc0qZLZmhao#W88W&%8&8B@$$$$@@@@@B8&88B@@@@@@$$$$$$$$
-$$$$@$$$@@BBB%%8&&&&&&&M#M#*hbkhho*#WModdbm0XcuxQB$$$$$$$$$$$$$$$$$$B%&%%M&MaokmmkaMW8%B%%%B@@%%BB@@$$$$$$$$$$$$$$$$$$$$
-$$$$$$$@@@@BBBB%%%%%&&WWWM#M*o***##MM*ahokq0Z*B@B$$$$$$$$$$$$$$$$$$$$$$&qXYQo@$$$@@$$$$$$$$$$$$@@@$$$$$$$$$$$$$$$$$$$$$$
-$$$$$$$@@@@BBBB@@$$$$$$$$$$$$$$$$$$$$$@@$$@Wkdb##B$$$$$$$$$$$$$$$$$$$$$$$$B#8B@@@@B@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
-$$$$$$$$$$$$$$@@$$$$@$$$$$$$$@@@BB%8BB@$$@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
-$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+<p align="center">
+  <img src="assets/image-clean.png" width="100%" alt="cover">
+</p>
+<p align="center">
+  <img src="assets/caption.svg" width="220" alt="Wanderer above the Sea of Fog">
+</p>
