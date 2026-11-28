@@ -4,7 +4,7 @@
 <p align="center"><sub><i>Wanderer above the Sea of Fog</i> · Caspar David Friedrich, 1818</sub></p>
 
 CS Undergraduate.
-<sub>[ujaanmukherjee.com](https://ujaanmukherjee.com) | [LinkedIn](https://linkedin.com/in/um007)</sub>
+[ujaanmukherjee.com](https://ujaanmukherjee.com) | [LinkedIn](https://linkedin.com/in/um007)</sub>
 
 **On-going**
 - [precision-pdhg](https://github.com/KireinaR/precision-pdhg): where fp32 breaks a GPU linear-programming solver, and what it buys in speed. C++/CUDA, validated against HiGHS.
