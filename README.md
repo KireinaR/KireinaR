@@ -7,7 +7,7 @@ CS Undergraduate.
 [ujaanmukherjee.com](https://ujaanmukherjee.com) | [LinkedIn](https://linkedin.com/in/um007)</sub>
 
 **On-going**
-- [precision-pdhg](https://github.com/KireinaR/precision-pdhg): where fp32 breaks a GPU linear-programming solver, and what it buys in speed. C++/CUDA, validated against HiGHS.
+- [pdhg-precision](https://github.com/KireinaR/pdhg-precision): where fp32 breaks a GPU linear-programming solver, and what it buys in speed. C++/CUDA, validated against HiGHS.
 - Kernel-level containment of prompt-injected AI agents with eBPF, with Sayan Ghosh (in progress).
 
 **Selected work**
