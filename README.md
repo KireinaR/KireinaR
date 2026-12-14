@@ -1,5 +1,10 @@
+<p align="center">
+  <img src="assets/image-clean.png" width="100%" alt="Caspar David Friedrich, Wanderer above the Sea of Fog (1818)">
+</p>
+<p align="center"><sub><i>Wanderer above the Sea of Fog</i> · Caspar David Friedrich, 1818</sub></p>
+
 CS undergraduate at IEM Kolkata. GPU computing, CUDA and systems programming in C++.
-[ujaanmukherjee.com](https://ujaanmukherjee.com) | [LinkedIn](https://linkedin.com/in/um007)
+[ujaanmukherjee.com](https://ujaanmukherjee.com) | [LinkedIn](https://linkedin.com/in/um007) | ujaanm.dev@gmail.com
 
 **Ongoing**
 - [pdhg-precision](https://github.com/KireinaR/pdhg-precision): where fp32 breaks a GPU linear-programming solver, and what it buys in speed. C++/CUDA, validated against HiGHS.
