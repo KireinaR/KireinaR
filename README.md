@@ -3,7 +3,7 @@
 </p>
 <p align="center"><sub><i>Wanderer above the Sea of Fog</i> · Caspar David Friedrich, 1818</sub></p>
 
-CS undergraduate at IEM Kolkata. GPU computing, CUDA and systems programming in C++.
+CS undergraduate. GPU computing. CUDA and systems programming in C++.
 [ujaanmukherjee.com](https://ujaanmukherjee.com) | [LinkedIn](https://linkedin.com/in/um007) | ujaanm.dev@gmail.com
 
 **Ongoing**
